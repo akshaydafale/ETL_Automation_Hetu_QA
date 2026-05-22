@@ -1,0 +1,11 @@
+product_id,product_name,category,supplier_id,price
+101,Laptop,Electronics,201,60000
+102,Mouse,Electronics,202,500
+103,Keyboard,Electronics,202,1500
+104,Chair,Furniture,203,3000
+105,Table,Furniture,203,7000
+106,Monitor,Electronics,201,12000
+107,Printer,Electronics,202,8000
+108,Desk,Furniture,203,4000
+109,Router,Electronics,201,2000
+110,Speaker,Electronics,202,2500

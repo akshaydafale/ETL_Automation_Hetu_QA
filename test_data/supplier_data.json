@@ -1,0 +1,17 @@
+[
+  {
+    "supplier_id": 201,
+    "supplier_name": "TechSupplier Pvt Ltd",
+    "city": "Mumbai"
+  },
+  {
+    "supplier_id": 202,
+    "supplier_name": "GadgetWorld",
+    "city": "Pune"
+  },
+  {
+    "supplier_id": 203,
+    "supplier_name": "FurniCo",
+    "city": "Nagpur"
+  }
+]
